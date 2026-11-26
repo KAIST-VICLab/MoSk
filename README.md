@@ -25,7 +25,7 @@
         <a href="https://kaist-viclab.github.io/MoSk_site/" target='_blank'>
         <img src="https://img.shields.io/badge/🏠-Project%20Page-blue">
         </a>
-        <!-- ARXIV_BADGE_START --><img src="https://img.shields.io/badge/arXiv-Coming%20Soon-lightgrey" alt="arXiv: coming soon"><!-- ARXIV_BADGE_END -->
+        <!-- ARXIV_BADGE_START --><a href="https://arxiv.org/abs/2611.34022" target="_blank"><img src="https://img.shields.io/badge/arXiv-2611.34022-b31b1b.svg" alt="arXiv"></a><!-- ARXIV_BADGE_END -->
         <img src="https://img.shields.io/badge/🤗-Models%20Coming%20Soon-lightgrey">
         <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/KAIST-VICLab/MoSk">
     </h4>
@@ -321,7 +321,7 @@ Code and pre-trained weights are **not yet public**. This repository will be pop
 @article{chen2026mosk,
   title={MoSk: A Unified Motion-Skeleton Foundation Model for Human Motion Understanding and Generation},
   author={Chen, Yun and Kim, Munchurl and Do, Jeonghyeok},
-  journal={arXiv preprint arXiv:XXXX.XXXXX},
+  journal={arXiv preprint arXiv:2611.34022},
   year={2026}
 }
 ```
